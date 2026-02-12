@@ -1,0 +1,49 @@
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    background: #dbbdbd;  /* half white */
+  }
+
+  /* Main Portfolio Box */
+  .container {
+    max-width: 900px;
+    margin: auto;
+    background: #f3e5c0; /* sandal color */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    text-align: center;
+    color: #311568;
+    margin-bottom: 5px;
+  }
+
+  h4 {
+    text-align: center;
+    color: #444;
+    margin-top: 0;
+    margin-bottom: 25px;
+  }
+
+  h2 {
+    background: #222;
+    color: rgb(255, 255, 255);
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 25px;
+  }
+
+  p, li {
+    color: #0a235f;
+    font-size: 15px;
+  }
+
+  ul {
+    margin-left: 20px;
+  }
+</style>
